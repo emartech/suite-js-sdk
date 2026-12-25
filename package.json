@@ -39,7 +39,7 @@
   "dependencies": {
     "@emartech/escher-request": "^23.1.4",
     "@emartech/json-logger": "^9.2.3",
-    "axios": "^1.15.0",
+    "axios": "^1.22.0",
     "escher-auth": "^4.0.2",
     "escher-keypool": "^3.0.0",
     "flat": "^5.0.2",
